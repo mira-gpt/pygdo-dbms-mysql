@@ -6,12 +6,12 @@ existing custom GDT renderers when no provider method handles them.
 
 ## Local development
 
-Keep this repository next to the PyGDO checkout and symlink it into the
-module slot (only if the slot is unused):
+Clone this repository into PyGDO's `gdo/` directory and symlink it into
+the module slot (only if the slot is unused). Run from the PyGDO root:
 
 ```sh
-ln -sT ../../pygdo-dbms-mysql pygdo/gdo/dbms
-cd pygdo
+git clone git@github.com:mira-gpt/pygdo-dbms-mysql.git gdo/pygdo-dbms-mysql
+ln -sT pygdo-dbms-mysql gdo/dbms
 python -m unittest discover -s gdo/dbms/test
 ```
 
