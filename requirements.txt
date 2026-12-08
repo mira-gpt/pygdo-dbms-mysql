@@ -1,0 +1,2 @@
+# Match the dependency currently used by PyGDO's MySQL backend.
+mysql-connector
